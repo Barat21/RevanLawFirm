@@ -19,7 +19,7 @@ const teamMembers: TeamMember[] = [
     role: 'Associate Advocate',
     specialty: 'Civil & Writ Litigation',
     bio: 'Handles drafting, pleadings, and courtroom appearances across civil disputes, writ petitions, and appellate matters.',
-    image: '/images/team-1.jpg',
+    image: `${import.meta.env.BASE_URL}images/team-1.jpg`,
     email: 'revanlawfirm@gmail.com',
   },
   {
@@ -27,7 +27,7 @@ const teamMembers: TeamMember[] = [
     role: 'Associate Advocate',
     specialty: 'Property & Registration',
     bio: 'Focuses on title verification, land documentation, partition suits, and real estate advisory for individuals and families.',
-    image: '/images/team-2.jpg',
+    image: `${import.meta.env.BASE_URL}images/team-2.jpg`,
     email: 'revanlawfirm@gmail.com',
   },
   {
@@ -35,7 +35,7 @@ const teamMembers: TeamMember[] = [
     role: 'Associate Advocate',
     specialty: 'Matrimonial & Family Law',
     bio: 'Provides compassionate, strategic representation in family settlements, custody, maintenance, and matrimonial proceedings.',
-    image: '/images/team-3.jpg',
+    image: `${import.meta.env.BASE_URL}images/team-3.jpg`,
     email: 'revanlawfirm@gmail.com',
   },
 ];

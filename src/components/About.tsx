@@ -21,7 +21,7 @@ export function About() {
           <div className="relative">
             <div className="relative overflow-hidden rounded-sm">
               <img
-                src="/images/about-library.jpg"
+                src={`${import.meta.env.BASE_URL}images/about-library.jpg`}
                 alt="Floor-to-ceiling wooden bookshelves filled with bound legal volumes in a law firm library"
                 className="aspect-[4/5] max-h-[660px] w-full object-cover object-[50%_60%]"
               />

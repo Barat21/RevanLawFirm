@@ -7,7 +7,7 @@ const attorneys = [
     role: 'Founder & Advocate',
     bio: 'A second-generation advocate with over 9 years of experience in civil and constitutional litigation, including writ proceedings, property disputes, matrimonial matters and registration-related cases. He has served as Counsel for the Government of Tamil Nadu before the National Green Tribunal (Southern Zone), representing State Government Departments before the Tribunal.',
     bio2: 'His practice is centred on strategic litigation, meticulous legal analysis and effective courtroom advocacy, with an emphasis on understanding the intricacies of each matter and providing practical, legally sound solutions to clients. Drawing from a family tradition in the legal profession, he brings a disciplined, client-focused and results-oriented approach to every brief.',
-    image: '/images/founder.jpg',
+    image: `${import.meta.env.BASE_URL}images/founder.jpg`,
   },
 ];
 
